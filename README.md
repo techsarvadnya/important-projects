@@ -56,3 +56,67 @@ Every project will develop at its own pace, from an initial idea to a working im
   <br>
   <em>Turning ideas into meaningful technology, one project at a time.</em>
 </p>
+
+-----------------------------------------------------------------------------------------------------
+
+---
+
+# 🚀 Projects
+
+## 📚 1. Phoenix-Learn Student Desk
+
+<p align="center">
+  <b>A Simple Python-Based Student Information & Analysis System</b>
+</p>
+
+### 🌟 About the Project
+
+Phoenix-Learn Student Desk is a command-line application developed using Python.
+
+The program collects student information, formats student profiles, analyses usernames and examines student feedback.
+
+This project was created to practise Python programming concepts through a practical, real-world application.
+
+### ✨ Features
+
+- 👤 **Student Information:** Collects the student's name, username, favourite subject and feedback.
+- 📝 **Profile Formatter:** Removes unnecessary spaces and formats names and subjects.
+- 🔍 **Username Analyzer:** Analyses username length, first and last characters, and extracts character sequences.
+- 📊 **Feedback Analyzer:** Calculates feedback length, counts occurrences of the word "Python", and displays uppercase and lowercase versions.
+- 📄 **Student Report:** Displays the collected and formatted student information.
+
+### 🛠️ Technologies Used
+
+- Python
+- Visual Studio Code
+
+### 🧠 Python Concepts Practised
+
+- Strings
+- Variables and User Input
+- String Indexing
+- Negative Indexing
+- String Slicing
+- String Methods
+- `len()`, `count()`
+- `strip()`, `title()`, `upper()`, `lower()`
+- Escape Sequences
+- Debugging and Problem Solving
+
+### 🎯 Project Objective
+
+The main objective of this project was to apply Python fundamentals to build a practical application independently.
+
+It helped me understand how different programming concepts can work together to solve a real-world problem.
+
+### 📌 Project Status
+
+✅ Initial Version Completed
+
+🚧 Future improvements and additional features planned.
+
+---
+
+**Learn by Building. Improve by Debugging. Grow by Creating.** 🚀
+
+----------------------------------------------------------------------------------------------------
